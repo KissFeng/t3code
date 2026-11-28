@@ -4420,6 +4420,8 @@ export const ThreadFeed = memo(function ThreadFeed(props: ThreadFeedProps) {
               : {})}
             scrollToOverflowEnabled
             estimatedItemSize={180}
+            // Rows a disclosure reveals in bulk otherwise paint for a frame at estimated spots, over their neighbours.
+            experimental_hideItemsUntilMeasured
             alignItemsAtEnd
             initialScrollAtEnd
             onReady={() => {
